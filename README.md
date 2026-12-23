@@ -90,3 +90,11 @@ Strict by default, with flags to loosen. Flags only, no config file. Ambiguity i
 ## History
 
 - v0.1.0: initial tagged release.
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/qifub/main/docs/zifef.md
+- https://raw.githubusercontent.com/gomyx/qifub/main/docs/vibip.md
+- https://raw.githubusercontent.com/fehoz/ceqap/main/docs/diget.md
+- https://raw.githubusercontent.com/fehoz/pahow/main/docs/remok.md
+- https://raw.githubusercontent.com/fehoz/vajaw/main/docs/bafug.md
